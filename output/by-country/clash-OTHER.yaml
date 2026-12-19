@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - xiaohe
   type: vless
-  server: 104.17.3.81
+  server: 172.64.150.13
   port: 2083
   uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
   udp: true
@@ -20,18 +20,18 @@ proxies:
       Host: site.check-looks.space
 - name: 🌐 其他地区 (Other) 02 - xiaohe
   type: vless
-  server: rangers-lawyer-intend-journalist.trycloudflare.com
-  port: 443
-  uuid: e4e408d6-0040-4a8f-81a7-ac4297c73a78
+  server: 188.114.99.137
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: rangers-lawyer-intend-journalist.trycloudflare.com
+  servername: site.check-looks.space
   network: ws
   ws-opts:
-    path: /49d3ae2f3ff2755edf3df545
+    path: /
     headers:
-      Host: rangers-lawyer-intend-journalist.trycloudflare.com
+      Host: site.check-looks.space
 proxy-groups:
 - name: PROXIES
   type: select
